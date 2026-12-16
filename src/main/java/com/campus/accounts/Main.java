@@ -34,7 +34,7 @@ public class Main {
         
         // User user = SessionManager.getInstance().getCurrentUser();
         // BookingPolicy policy = PolicyFactory.forRole(user.getRole());
-        // String reason = policy.checkEligibility(user, requiresLabTraining, requestedHours);
+        // String reason = policy.checkEligibility(user:User, requiresLabTraining:boolean, requestedHours:int);
 
     }
     // also for demo, delete it bardo 3ady
