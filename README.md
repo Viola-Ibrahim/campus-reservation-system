@@ -38,3 +38,57 @@ The Campus Facilities & Equipment Reservation System enables students, teaching 
 * **Design Patterns**: At least seven distinct, genuinely integrated GoF patterns spanning the three GoF categories. Merely naming classes after patterns or creating unused examples does not count.
 * **UML Class Diagram**: A readable class diagram showing major components, relationships, and the concrete participants in each implemented pattern.
 * **Documentation**: Provide a short matrix (pattern, design problem, participating classes, usage scenario, benefit/trade-off), plus a runnable scenarios covering each pattern.
+## Member 5 — Waitlists, Check-In & Notifications
+
+Member 5 is implemented in `src/main/java/com/campus/waitlist/`.
+
+- `WaitlistService` keeps a FIFO queue for each resource and exact time slot. It implements Member 4's `LifecycleTransitionListener` and notifies the oldest matching user when a lifecycle transition releases a slot.
+- `NotificationService` publishes notifications to registered `WaitlistObserver` listeners (Observer pattern).
+- `CheckInService` and `NoShowService` call Member 4's `ApprovalWorkflowService`, so lifecycle rules remain in one place.
+- A notification does not reserve a slot automatically. The notified user must book through Member 3's `ReservationService`, where Member 1's eligibility rules and Member 2's resource data are still checked.
+- `InMemoryWaitlistRepository` is an in-memory implementation, consistent with the project's current in-memory reservation repository. It is not persistent storage.
+
+### Register Member 5
+
+Create these objects in the application's composition root after the shared reservation repository, resource provider and approval workflow have been created:
+
+```java
+NotificationService notifications = new NotificationService();
+WaitlistService waitlists = new WaitlistService(
+        new InMemoryWaitlistRepository(), notifications);
+waitlists.connectTo(approvalWorkflowService);
+notifications.addObserver(notification ->
+        System.out.println("Notification for " + notification.getUserId()
+                + ": " + notification.getMessage()));
+```
+
+The same `ApprovalWorkflowService` instance must be used for booking lifecycle actions. Do not create a separate lifecycle context for the waitlist.
+
+### Integration tests
+
+`src/test/java/com/campus/reservations/WaitlistIntegrationTest.java` covers FIFO notification after cancellation, matching resource/time-slot behavior, check-in, and no-show release. The tests use the project's shared test fixture and real Member 4 workflow with Member 3's reservation repository and Member 2's resource provider.
+
+
+## Member 5 tests
+
+Member 5 unit tests are under `src/test/java/com/campus/waitlist`:
+- `WaitlistEntryTest`
+- `WaitlistRepositoryTest`
+- `WaitlistServiceTest`
+- `NotificationServiceTest`
+
+The existing `src/test/java/com/campus/reservations/WaitlistIntegrationTest.java`
+covers the waitlist lifecycle with the reservation and approval modules.
+
+Run all tests from the project root with:
+
+```bash
+mvn test
+```
+
+The project now includes a Maven `pom.xml` with JUnit 5. In IntelliJ, open the
+project root (the folder containing `pom.xml`), allow Maven to load, then run
+the test classes from the test tree or use the Maven tool window's `test` goal.
+
+Note: the waitlist repository is currently in-memory. These tests verify the
+current implementation and do not imply persistent database storage.
