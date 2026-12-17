@@ -92,3 +92,16 @@ the test classes from the test tree or use the Maven tool window's `test` goal.
 
 Note: the waitlist repository is currently in-memory. These tests verify the
 current implementation and do not imply persistent database storage.
+
+## Member 6 — Calendar Sync, Utilization Reports, Facade, GUI & Documentation
+
+Member 6 integrates all six modules behind `CampusSystemFacade` and provides:
+
+- **Calendar Sync & Daily Schedules (`src/main/java/com/campus/calendar/`) — Adapter Pattern:** `CalendarFormatAdapter` implemented by `ICalCalendarAdapter` (wrapping `ICalLibrary` for `.ics`) and `CsvCalendarAdapter` (wrapping `CsvScheduleCodec` for `.csv`), wired into `CalendarSyncService`.
+- **Utilization & Frequent Cancellations Reports (`src/main/java/com/campus/reports/`) — Decorator Pattern:** `BasicUtilizationReport` dynamically wrapped at runtime by `FrequentCancellationsDecorator`, `PeakHoursDecorator`, `ExecutiveSummaryDecorator`, and `HeaderFooterDecorator`.
+- **Unified Composition Root (`src/main/java/com/campus/facade/`) — Facade Pattern (Bonus):** `CampusSystemFacade` integrates Members 1–6 (including Member 5's `WaitlistService`, `NotificationService`, `CheckInService`, and `NoShowService`).
+- **Desktop GUI (`src/main/java/com/campus/gui/`):** Run `main.java.com.campus.gui.CampusApp` to launch the 7-tab Swing desktop application with pre-seeded demo data.
+- **Documentation & UML (`docs/`):**
+  - [Design Patterns Matrix & Runnable Scenarios](docs/DESIGN_PATTERNS_DOCUMENTATION.md) (all 12 GoF patterns: 7 core + 5 bonus).
+  - [UML Class Diagrams (Mermaid)](docs/UML_CLASS_DIAGRAM.md) and [PlantUML Source](docs/uml_class_diagram.puml).
+
