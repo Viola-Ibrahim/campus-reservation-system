@@ -102,6 +102,6 @@ Member 6 integrates all six modules behind `CampusSystemFacade` and provides:
 - **Unified Composition Root (`src/main/java/com/campus/facade/`) — Facade Pattern (Bonus):** `CampusSystemFacade` integrates Members 1–6 (including Member 5's `WaitlistService`, `NotificationService`, `CheckInService`, and `NoShowService`).
 - **Desktop GUI (`src/main/java/com/campus/gui/`):** Run `main.java.com.campus.gui.CampusApp` to launch the 7-tab Swing desktop application with pre-seeded demo data.
 - **Documentation & UML (`docs/`):**
-  - [Design Patterns Matrix & Runnable Scenarios](docs/DESIGN_PATTERNS_DOCUMENTATION.md) (all 12 GoF patterns: 7 core + 5 bonus).
-  - [UML Class Diagrams (Mermaid)](docs/UML_CLASS_DIAGRAM.md) and [PlantUML Source](docs/uml_class_diagram.puml).
+  - [Design Patterns Documentation (PDF)](docs/Design_Patterns_Documentation.pdf) — 12-Pattern Matrix (7 core + 5 bonus) & 12 Runnable Scenarios.
+  - [UML Class Diagram (PDF)](docs/UML_Class_Diagram.pdf) — 4-page visual UML 2.5 class diagrams covering all 6 modules and all 12 GoF patterns.
 
