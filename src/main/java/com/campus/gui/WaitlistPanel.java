@@ -9,6 +9,7 @@ import main.java.com.campus.reservations.model.Reservation;
 import main.java.com.campus.reservations.model.TimeSlot;
 import main.java.com.campus.waitlist.model.Notification;
 import main.java.com.campus.waitlist.model.WaitlistEntry;
+import java.util.ArrayList;
 
 import javax.swing.BorderFactory;
 import javax.swing.JButton;
@@ -23,6 +24,7 @@ import javax.swing.JTextField;
 import javax.swing.table.DefaultTableModel;
 import java.awt.BorderLayout;
 import java.awt.FlowLayout;
+import java.time.Duration;
 import java.time.LocalDate;
 import java.time.LocalTime;
 import java.time.format.DateTimeFormatter;
@@ -113,7 +115,13 @@ public class WaitlistPanel extends JPanel implements RefreshablePanel {
         actions.setOpaque(false);
         JButton claimBtn = Theme.styledButton("Claim & Book Notified Slot", Theme.SUCCESS);
         claimBtn.addActionListener(e -> onClaimSelected());
+        JButton leaveBtn = Theme.styledButton("Leave / Decline", Theme.WARNING);
+        leaveBtn.addActionListener(e -> onLeaveSelected());
+        JButton expireBtn = Theme.styledButton("Expire Stale Offers (30 min)", Theme.PRIMARY);
+        expireBtn.addActionListener(e -> onExpireOffers());
         actions.add(claimBtn);
+        actions.add(leaveBtn);
+        actions.add(expireBtn);
 
         card.add(actions, BorderLayout.NORTH);
         card.add(Theme.wrapScroll(waitlistTable), BorderLayout.CENTER);
@@ -145,8 +153,11 @@ public class WaitlistPanel extends JPanel implements RefreshablePanel {
 
         checkInBtn.addActionListener(e -> onCheckInSelected());
         noShowBtn.addActionListener(e -> onNoShowSelected());
+        JButton autoBtn = Theme.styledButton("Auto-Release Overdue (15 min)", Theme.WARNING);
+        autoBtn.addActionListener(e -> onAutoRelease());
         btnBar.add(checkInBtn);
         btnBar.add(noShowBtn);
+        btnBar.add(autoBtn);
 
         right.add(btnBar, BorderLayout.NORTH);
         right.add(Theme.wrapScroll(confirmedTable), BorderLayout.CENTER);
@@ -194,6 +205,40 @@ public class WaitlistPanel extends JPanel implements RefreshablePanel {
         JOptionPane.showMessageDialog(this, decision.toString(),
                 decision.isRejected() ? "Claim Rejected" : "Slot Booked From Waitlist",
                 decision.isRejected() ? JOptionPane.WARNING_MESSAGE : JOptionPane.INFORMATION_MESSAGE);
+        onDataChanged.run();
+    }
+
+    private void onLeaveSelected() {
+        int row = waitlistTable.getSelectedRow();
+        if (row < 0) {
+            JOptionPane.showMessageDialog(this, "Select one of your waitlist entries first.");
+            return;
+        }
+        String entryId = (String) waitlistModel.getValueAt(row, 0);
+        boolean done = facade.leaveWaitlist(entryId);
+        JOptionPane.showMessageDialog(this,
+                done ? "Entry " + entryId + " cancelled. If it held an offer, the next person in line was notified."
+                     : "Could not cancel " + entryId + " (only the owner or an ADMIN can cancel an active entry).",
+                done ? "Waitlist Updated" : "Action Rejected",
+                done ? JOptionPane.INFORMATION_MESSAGE : JOptionPane.WARNING_MESSAGE);
+        onDataChanged.run();
+    }
+
+    private void onExpireOffers() {
+        int expired = facade.expireStaleWaitlistOffers(Duration.ofMinutes(30)).size();
+        JOptionPane.showMessageDialog(this,
+                expired + " stale offer(s) expired and passed to the next person in line.",
+                "Offers Checked", JOptionPane.INFORMATION_MESSAGE);
+        onDataChanged.run();
+    }
+
+    private void onAutoRelease() {
+        List<TransitionResult> results = new ArrayList<>(facade.autoReleaseOverdueReservations(Duration.ofMinutes(15)));
+        long released = results.stream().filter(TransitionResult::isSuccess).count();
+        String detail = results.isEmpty() ? "No overdue confirmed bookings."
+                : released + " of " + results.size() + " overdue booking(s) released"
+                  + (released < results.size() ? " (only STAFF or ADMIN can release)." : ".");
+        JOptionPane.showMessageDialog(this, detail, "Auto-Release", JOptionPane.INFORMATION_MESSAGE);
         onDataChanged.run();
     }
 

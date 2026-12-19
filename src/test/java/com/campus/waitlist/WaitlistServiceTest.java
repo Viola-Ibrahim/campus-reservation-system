@@ -32,8 +32,9 @@ class WaitlistServiceTest {
     }
 
     @Test void onlyNotifiedEntryCanBeMarkedBooked() {
+        Clock clock = Clock.fixed(Instant.parse("2026-12-17T08:00:00Z"), ZoneOffset.UTC);
         WaitlistService service = new WaitlistService(
-                new InMemoryWaitlistRepository(), new NotificationService());
+                new InMemoryWaitlistRepository(), new NotificationService(clock), clock);
         WaitlistEntry entry = service.join("S1", "R1", slot());
 
         assertFalse(service.markBooked(entry.getId()));

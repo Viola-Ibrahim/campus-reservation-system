@@ -5,259 +5,18 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="6c0aab1d-d280-4c08-bfdc-ec970dbbb0ed" name="Changes" comment="">
-      <change beforePath="$PROJECT_DIR$/.gitignore" beforeDir="false" afterPath="$PROJECT_DIR$/.gitignore" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/campus-reservation-system.iml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/campus-reservation-system.iml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/misc.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/misc.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/modules.xml" beforeDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/README.md" beforeDir="false" afterPath="$PROJECT_DIR$/README.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/campus-reservation-system-main/.gitignore" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/campus-reservation-system-main/README.md" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/campus-reservation-system-main/src/main/java/com/campus/accounts/Main.java" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/campus-reservation-system-main/src/main/java/com/campus/accounts/Role.java" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/campus-reservation-system-main/src/main/java/com/campus/accounts/SessionManager.java" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/campus-reservation-system-main/src/main/java/com/campus/accounts/User.java" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/campus-reservation-system-main/src/main/java/com/campus/accounts/policy/AdminPolicy.java" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/campus-reservation-system-main/src/main/java/com/campus/accounts/policy/BookingPolicy.java" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/campus-reservation-system-main/src/main/java/com/campus/accounts/policy/FacultyPolicy.java" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/campus-reservation-system-main/src/main/java/com/campus/accounts/policy/PolicyFactory.java" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/campus-reservation-system-main/src/main/java/com/campus/accounts/policy/StaffPolicy.java" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/campus-reservation-system-main/src/main/java/com/campus/accounts/policy/StudentPolicy.java" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/campus-reservation-system-main/src/main/java/com/campus/accounts/policy/TAPolicy.java" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/campus-reservation-system-main/src/main/java/com/campus/approvals/chain/AdminApprovalHandler.java" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/campus-reservation-system-main/src/main/java/com/campus/approvals/chain/ApprovalHandler.java" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/campus-reservation-system-main/src/main/java/com/campus/approvals/chain/InstantApprovalHandler.java" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/campus-reservation-system-main/src/main/java/com/campus/approvals/chain/LabSafetyReviewHandler.java" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/campus-reservation-system-main/src/main/java/com/campus/approvals/demo/ApprovalDemo.java" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/campus-reservation-system-main/src/main/java/com/campus/approvals/model/ApprovalDecision.java" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/campus-reservation-system-main/src/main/java/com/campus/approvals/model/ApprovalRequest.java" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/campus-reservation-system-main/src/main/java/com/campus/approvals/model/ApprovalStage.java" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/campus-reservation-system-main/src/main/java/com/campus/approvals/model/LifecycleEvent.java" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/campus-reservation-system-main/src/main/java/com/campus/approvals/model/LifecycleStatus.java" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/campus-reservation-system-main/src/main/java/com/campus/approvals/model/LifecycleTransitionListener.java" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/campus-reservation-system-main/src/main/java/com/campus/approvals/model/TransitionResult.java" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/campus-reservation-system-main/src/main/java/com/campus/approvals/service/ApprovalInitialStatusResolver.java" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/campus-reservation-system-main/src/main/java/com/campus/approvals/service/ApprovalWorkflowService.java" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/campus-reservation-system-main/src/main/java/com/campus/approvals/state/AbstractBookingState.java" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/campus-reservation-system-main/src/main/java/com/campus/approvals/state/BookingLifecycleContext.java" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/campus-reservation-system-main/src/main/java/com/campus/approvals/state/BookingState.java" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/campus-reservation-system-main/src/main/java/com/campus/approvals/state/CancelledState.java" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/campus-reservation-system-main/src/main/java/com/campus/approvals/state/CheckedInState.java" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/campus-reservation-system-main/src/main/java/com/campus/approvals/state/ConfirmedState.java" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/campus-reservation-system-main/src/main/java/com/campus/approvals/state/NoShowState.java" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/campus-reservation-system-main/src/main/java/com/campus/approvals/state/PendingState.java" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/campus-reservation-system-main/src/main/java/com/campus/approvals/state/RejectedState.java" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/campus-reservation-system-main/src/main/java/com/campus/catalog/composite/AbstractCatalogComponent.java" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/campus-reservation-system-main/src/main/java/com/campus/catalog/composite/AbstractCatalogComposite.java" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/campus-reservation-system-main/src/main/java/com/campus/catalog/composite/BookableResource.java" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/campus-reservation-system-main/src/main/java/com/campus/catalog/composite/Building.java" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/campus-reservation-system-main/src/main/java/com/campus/catalog/composite/CatalogComponent.java" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/campus-reservation-system-main/src/main/java/com/campus/catalog/composite/Equipment.java" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/campus-reservation-system-main/src/main/java/com/campus/catalog/composite/Floor.java" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/campus-reservation-system-main/src/main/java/com/campus/catalog/composite/Laboratory.java" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/campus-reservation-system-main/src/main/java/com/campus/catalog/composite/MeetingSpace.java" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/campus-reservation-system-main/src/main/java/com/campus/catalog/composite/Room.java" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/campus-reservation-system-main/src/main/java/com/campus/catalog/composite/StudyRoom.java" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/campus-reservation-system-main/src/main/java/com/campus/catalog/demo/CatalogDemo.java" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/campus-reservation-system-main/src/main/java/com/campus/catalog/factory/EquipmentFactory.java" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/campus-reservation-system-main/src/main/java/com/campus/catalog/factory/LaboratoryFactory.java" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/campus-reservation-system-main/src/main/java/com/campus/catalog/factory/MeetingSpaceFactory.java" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/campus-reservation-system-main/src/main/java/com/campus/catalog/factory/ResourceFactory.java" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/campus-reservation-system-main/src/main/java/com/campus/catalog/factory/ResourceFactoryRegistry.java" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/campus-reservation-system-main/src/main/java/com/campus/catalog/factory/ResourceSpec.java" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/campus-reservation-system-main/src/main/java/com/campus/catalog/factory/StudyRoomFactory.java" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/campus-reservation-system-main/src/main/java/com/campus/catalog/model/CatalogOperationResult.java" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/campus-reservation-system-main/src/main/java/com/campus/catalog/model/ComponentType.java" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/campus-reservation-system-main/src/main/java/com/campus/catalog/model/EquipmentCondition.java" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/campus-reservation-system-main/src/main/java/com/campus/catalog/model/ResourceType.java" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/campus-reservation-system-main/src/main/java/com/campus/catalog/model/ResourceUpdate.java" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/campus-reservation-system-main/src/main/java/com/campus/catalog/service/CampusCatalogSeeder.java" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/campus-reservation-system-main/src/main/java/com/campus/catalog/service/ResourceCatalogService.java" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/campus-reservation-system-main/src/main/java/com/campus/reservations/command/AbstractReservationCommand.java" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/campus-reservation-system-main/src/main/java/com/campus/reservations/command/BookReservationCommand.java" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/campus-reservation-system-main/src/main/java/com/campus/reservations/command/CancelReservationCommand.java" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/campus-reservation-system-main/src/main/java/com/campus/reservations/command/ModifyReservationCommand.java" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/campus-reservation-system-main/src/main/java/com/campus/reservations/command/ReservationChanges.java" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/campus-reservation-system-main/src/main/java/com/campus/reservations/command/ReservationCommand.java" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/campus-reservation-system-main/src/main/java/com/campus/reservations/command/ReservationInvoker.java" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/campus-reservation-system-main/src/main/java/com/campus/reservations/demo/ReservationDemo.java" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/campus-reservation-system-main/src/main/java/com/campus/reservations/integration/ResourceProvider.java" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/campus-reservation-system-main/src/main/java/com/campus/reservations/integration/ResourceView.java" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/campus-reservation-system-main/src/main/java/com/campus/reservations/integration/stub/InMemoryResourceProvider.java" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/campus-reservation-system-main/src/main/java/com/campus/reservations/integration/stub/SimpleResource.java" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/campus-reservation-system-main/src/main/java/com/campus/reservations/model/OperationResult.java" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/campus-reservation-system-main/src/main/java/com/campus/reservations/model/Reservation.java" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/campus-reservation-system-main/src/main/java/com/campus/reservations/model/ReservationBuilder.java" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/campus-reservation-system-main/src/main/java/com/campus/reservations/model/ReservationStatus.java" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/campus-reservation-system-main/src/main/java/com/campus/reservations/model/TimeSlot.java" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/campus-reservation-system-main/src/main/java/com/campus/reservations/repository/InMemoryReservationRepository.java" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/campus-reservation-system-main/src/main/java/com/campus/reservations/repository/ReservationRepository.java" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/campus-reservation-system-main/src/main/java/com/campus/reservations/service/BookingValidator.java" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/campus-reservation-system-main/src/main/java/com/campus/reservations/service/ConflictChecker.java" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/campus-reservation-system-main/src/main/java/com/campus/reservations/service/InitialStatusResolver.java" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/campus-reservation-system-main/src/main/java/com/campus/reservations/service/ReservationContext.java" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/campus-reservation-system-main/src/main/java/com/campus/reservations/service/ReservationService.java" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/campus-reservation-system-main/src/main/java/com/campus/reservations/service/ResourceSearchService.java" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/campus-reservation-system-main/src/main/java/com/campus/reservations/service/SearchCriteria.java" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/campus-reservation-system-main/src/main/java/com/campus/reservations/service/SequentialIdGenerator.java" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/campus-reservation-system-main/src/main/java/com/campus/waitlist/model/Notification.java" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/campus-reservation-system-main/src/main/java/com/campus/waitlist/model/WaitlistEntry.java" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/campus-reservation-system-main/src/main/java/com/campus/waitlist/observer/WaitlistObserver.java" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/campus-reservation-system-main/src/main/java/com/campus/waitlist/repository/InMemoryWaitlistRepository.java" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/campus-reservation-system-main/src/main/java/com/campus/waitlist/repository/WaitlistRepository.java" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/campus-reservation-system-main/src/main/java/com/campus/waitlist/service/CheckInService.java" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/campus-reservation-system-main/src/main/java/com/campus/waitlist/service/NoShowService.java" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/campus-reservation-system-main/src/main/java/com/campus/waitlist/service/NotificationService.java" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/campus-reservation-system-main/src/main/java/com/campus/waitlist/service/WaitlistService.java" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/campus-reservation-system-main/src/test/java/com/campus/approvals/ApprovalChainTest.java" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/campus-reservation-system-main/src/test/java/com/campus/approvals/ApprovalWorkflowIntegrationTest.java" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/campus-reservation-system-main/src/test/java/com/campus/approvals/BookingStateLifecycleTest.java" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/campus-reservation-system-main/src/test/java/com/campus/catalog/CatalogReservationIntegrationTest.java" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/campus-reservation-system-main/src/test/java/com/campus/catalog/CompositeHierarchyTest.java" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/campus-reservation-system-main/src/test/java/com/campus/catalog/ResourceCatalogServiceTest.java" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/campus-reservation-system-main/src/test/java/com/campus/catalog/ResourceFactoryMethodTest.java" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/campus-reservation-system-main/src/test/java/com/campus/reservations/BookReservationCommandTest.java" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/campus-reservation-system-main/src/test/java/com/campus/reservations/CancelReservationCommandTest.java" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/campus-reservation-system-main/src/test/java/com/campus/reservations/ConflictCheckerTest.java" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/campus-reservation-system-main/src/test/java/com/campus/reservations/ModifyReservationCommandTest.java" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/campus-reservation-system-main/src/test/java/com/campus/reservations/ReservationBuilderTest.java" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/campus-reservation-system-main/src/test/java/com/campus/reservations/ReservationInvokerTest.java" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/campus-reservation-system-main/src/test/java/com/campus/reservations/ReservationServiceIntegrationTest.java" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/campus-reservation-system-main/src/test/java/com/campus/reservations/ResourceSearchServiceTest.java" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/campus-reservation-system-main/src/test/java/com/campus/reservations/TestEnv.java" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/campus-reservation-system-main/src/test/java/com/campus/reservations/TimeSlotTest.java" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/campus-reservation-system-main/src/test/java/com/campus/reservations/WaitlistIntegrationTest.java" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/campus-reservation-system-main/src/test/java/com/campus/waitlist/NotificationServiceTest.java" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/campus-reservation-system-main/src/test/java/com/campus/waitlist/WaitlistEntryTest.java" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/campus-reservation-system-main/src/test/java/com/campus/waitlist/WaitlistRepositoryTest.java" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/campus-reservation-system-main/src/test/java/com/campus/waitlist/WaitlistServiceTest.java" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/campus-reservation-system-main/target/maven-status/maven-compiler-plugin/compile/default-compile/createdFiles.lst" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/campus-reservation-system-main/target/maven-status/maven-compiler-plugin/compile/default-compile/inputFiles.lst" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/campus-reservation-system-main/target/maven-status/maven-compiler-plugin/testCompile/default-testCompile/createdFiles.lst" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/campus-reservation-system-main/target/maven-status/maven-compiler-plugin/testCompile/default-testCompile/inputFiles.lst" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/campus-reservation-system-main/target/surefire-reports/test.java.com.campus.approvals.ApprovalChainTest.txt" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/campus-reservation-system-main/target/surefire-reports/test.java.com.campus.approvals.ApprovalWorkflowIntegrationTest.txt" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/campus-reservation-system-main/target/surefire-reports/test.java.com.campus.approvals.BookingStateLifecycleTest.txt" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/campus-reservation-system-main/target/surefire-reports/test.java.com.campus.catalog.CatalogReservationIntegrationTest.txt" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/campus-reservation-system-main/target/surefire-reports/test.java.com.campus.catalog.CompositeHierarchyTest.txt" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/campus-reservation-system-main/target/surefire-reports/test.java.com.campus.catalog.ResourceCatalogServiceTest.txt" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/campus-reservation-system-main/target/surefire-reports/test.java.com.campus.catalog.ResourceFactoryMethodTest.txt" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/campus-reservation-system-main/target/surefire-reports/test.java.com.campus.reservations.BookReservationCommandTest.txt" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/campus-reservation-system-main/target/surefire-reports/test.java.com.campus.reservations.CancelReservationCommandTest.txt" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/campus-reservation-system-main/target/surefire-reports/test.java.com.campus.reservations.ConflictCheckerTest.txt" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/campus-reservation-system-main/target/surefire-reports/test.java.com.campus.reservations.ModifyReservationCommandTest.txt" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/campus-reservation-system-main/target/surefire-reports/test.java.com.campus.reservations.ReservationBuilderTest.txt" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/campus-reservation-system-main/target/surefire-reports/test.java.com.campus.reservations.ReservationInvokerTest.txt" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/campus-reservation-system-main/target/surefire-reports/test.java.com.campus.reservations.ReservationServiceIntegrationTest.txt" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/campus-reservation-system-main/target/surefire-reports/test.java.com.campus.reservations.ResourceSearchServiceTest.txt" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/campus-reservation-system-main/target/surefire-reports/test.java.com.campus.reservations.TimeSlotTest.txt" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/campus-reservation-system-main/target/surefire-reports/test.java.com.campus.reservations.WaitlistIntegrationTest.txt" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/campus-reservation-system-main/target/surefire-reports/test.java.com.campus.waitlist.NotificationServiceTest.txt" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/campus-reservation-system-main/target/surefire-reports/test.java.com.campus.waitlist.WaitlistEntryTest.txt" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/campus-reservation-system-main/target/surefire-reports/test.java.com.campus.waitlist.WaitlistRepositoryTest.txt" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/campus-reservation-system-main/target/surefire-reports/test.java.com.campus.waitlist.WaitlistServiceTest.txt" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/com/campus/accounts/Main.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/campus/accounts/Main.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/com/campus/accounts/Role.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/campus/accounts/Role.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/com/campus/accounts/SessionManager.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/campus/accounts/SessionManager.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/com/campus/accounts/User.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/campus/accounts/User.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/com/campus/accounts/policy/AdminPolicy.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/campus/accounts/policy/AdminPolicy.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/com/campus/accounts/policy/BookingPolicy.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/campus/accounts/policy/BookingPolicy.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/com/campus/accounts/policy/FacultyPolicy.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/campus/accounts/policy/FacultyPolicy.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/com/campus/accounts/policy/PolicyFactory.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/campus/accounts/policy/PolicyFactory.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/com/campus/accounts/policy/StaffPolicy.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/campus/accounts/policy/StaffPolicy.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/com/campus/accounts/policy/StudentPolicy.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/campus/accounts/policy/StudentPolicy.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/com/campus/accounts/policy/TAPolicy.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/campus/accounts/policy/TAPolicy.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/com/campus/approvals/chain/AdminApprovalHandler.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/campus/approvals/chain/AdminApprovalHandler.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/com/campus/approvals/chain/ApprovalHandler.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/campus/approvals/chain/ApprovalHandler.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/com/campus/approvals/chain/InstantApprovalHandler.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/campus/approvals/chain/InstantApprovalHandler.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/com/campus/approvals/chain/LabSafetyReviewHandler.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/campus/approvals/chain/LabSafetyReviewHandler.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/com/campus/approvals/demo/ApprovalDemo.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/campus/approvals/demo/ApprovalDemo.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/com/campus/approvals/model/ApprovalDecision.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/campus/approvals/model/ApprovalDecision.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/com/campus/approvals/model/ApprovalRequest.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/campus/approvals/model/ApprovalRequest.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/com/campus/approvals/model/ApprovalStage.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/campus/approvals/model/ApprovalStage.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/com/campus/approvals/model/LifecycleEvent.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/campus/approvals/model/LifecycleEvent.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/com/campus/approvals/model/LifecycleStatus.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/campus/approvals/model/LifecycleStatus.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/com/campus/approvals/model/LifecycleTransitionListener.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/campus/approvals/model/LifecycleTransitionListener.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/com/campus/approvals/model/TransitionResult.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/campus/approvals/model/TransitionResult.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/com/campus/approvals/service/ApprovalInitialStatusResolver.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/campus/approvals/service/ApprovalInitialStatusResolver.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/com/campus/approvals/service/ApprovalWorkflowService.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/campus/approvals/service/ApprovalWorkflowService.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/com/campus/approvals/state/AbstractBookingState.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/campus/approvals/state/AbstractBookingState.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/com/campus/approvals/state/BookingLifecycleContext.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/campus/approvals/state/BookingLifecycleContext.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/com/campus/approvals/state/BookingState.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/campus/approvals/state/BookingState.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/com/campus/approvals/state/CancelledState.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/campus/approvals/state/CancelledState.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/com/campus/approvals/state/CheckedInState.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/campus/approvals/state/CheckedInState.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/com/campus/approvals/state/ConfirmedState.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/campus/approvals/state/ConfirmedState.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/com/campus/approvals/state/NoShowState.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/campus/approvals/state/NoShowState.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/com/campus/approvals/state/PendingState.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/campus/approvals/state/PendingState.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/com/campus/approvals/state/RejectedState.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/campus/approvals/state/RejectedState.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/com/campus/catalog/composite/AbstractCatalogComponent.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/campus/catalog/composite/AbstractCatalogComponent.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/com/campus/catalog/composite/AbstractCatalogComposite.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/campus/catalog/composite/AbstractCatalogComposite.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/com/campus/catalog/composite/BookableResource.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/campus/catalog/composite/BookableResource.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/com/campus/catalog/composite/Building.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/campus/catalog/composite/Building.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/com/campus/catalog/composite/CatalogComponent.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/campus/catalog/composite/CatalogComponent.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/com/campus/catalog/composite/Equipment.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/campus/catalog/composite/Equipment.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/com/campus/catalog/composite/Floor.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/campus/catalog/composite/Floor.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/com/campus/catalog/composite/Laboratory.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/campus/catalog/composite/Laboratory.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/com/campus/catalog/composite/MeetingSpace.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/campus/catalog/composite/MeetingSpace.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/com/campus/catalog/composite/Room.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/campus/catalog/composite/Room.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/com/campus/catalog/composite/StudyRoom.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/campus/catalog/composite/StudyRoom.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/com/campus/catalog/demo/CatalogDemo.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/campus/catalog/demo/CatalogDemo.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/com/campus/catalog/factory/EquipmentFactory.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/campus/catalog/factory/EquipmentFactory.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/com/campus/catalog/factory/LaboratoryFactory.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/campus/catalog/factory/LaboratoryFactory.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/com/campus/catalog/factory/MeetingSpaceFactory.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/campus/catalog/factory/MeetingSpaceFactory.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/com/campus/catalog/factory/ResourceFactory.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/campus/catalog/factory/ResourceFactory.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/com/campus/catalog/factory/ResourceFactoryRegistry.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/campus/catalog/factory/ResourceFactoryRegistry.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/com/campus/catalog/factory/ResourceSpec.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/campus/catalog/factory/ResourceSpec.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/com/campus/catalog/factory/StudyRoomFactory.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/campus/catalog/factory/StudyRoomFactory.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/com/campus/catalog/model/CatalogOperationResult.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/campus/catalog/model/CatalogOperationResult.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/com/campus/catalog/model/ComponentType.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/campus/catalog/model/ComponentType.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/com/campus/catalog/model/EquipmentCondition.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/campus/catalog/model/EquipmentCondition.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/com/campus/catalog/model/ResourceType.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/campus/catalog/model/ResourceType.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/com/campus/catalog/model/ResourceUpdate.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/campus/catalog/model/ResourceUpdate.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/com/campus/catalog/service/CampusCatalogSeeder.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/campus/catalog/service/CampusCatalogSeeder.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/com/campus/catalog/service/ResourceCatalogService.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/campus/catalog/service/ResourceCatalogService.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/com/campus/reservations/command/AbstractReservationCommand.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/campus/reservations/command/AbstractReservationCommand.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/com/campus/reservations/command/BookReservationCommand.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/campus/reservations/command/BookReservationCommand.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/com/campus/reservations/command/CancelReservationCommand.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/campus/reservations/command/CancelReservationCommand.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/com/campus/reservations/command/ModifyReservationCommand.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/campus/reservations/command/ModifyReservationCommand.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/com/campus/reservations/command/ReservationChanges.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/campus/reservations/command/ReservationChanges.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/com/campus/reservations/command/ReservationCommand.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/campus/reservations/command/ReservationCommand.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/com/campus/reservations/command/ReservationInvoker.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/campus/reservations/command/ReservationInvoker.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/com/campus/reservations/demo/ReservationDemo.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/campus/reservations/demo/ReservationDemo.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/com/campus/reservations/integration/ResourceProvider.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/campus/reservations/integration/ResourceProvider.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/com/campus/reservations/integration/ResourceView.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/campus/reservations/integration/ResourceView.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/com/campus/reservations/integration/stub/InMemoryResourceProvider.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/campus/reservations/integration/stub/InMemoryResourceProvider.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/com/campus/reservations/integration/stub/SimpleResource.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/campus/reservations/integration/stub/SimpleResource.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/com/campus/reservations/model/OperationResult.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/campus/reservations/model/OperationResult.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/com/campus/reservations/model/Reservation.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/campus/reservations/model/Reservation.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/com/campus/reservations/model/ReservationBuilder.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/campus/reservations/model/ReservationBuilder.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/com/campus/reservations/model/ReservationStatus.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/campus/reservations/model/ReservationStatus.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/com/campus/reservations/model/TimeSlot.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/campus/reservations/model/TimeSlot.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/com/campus/reservations/repository/InMemoryReservationRepository.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/campus/reservations/repository/InMemoryReservationRepository.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/com/campus/reservations/repository/ReservationRepository.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/campus/reservations/repository/ReservationRepository.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/com/campus/reservations/service/BookingValidator.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/campus/reservations/service/BookingValidator.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/com/campus/reservations/service/ConflictChecker.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/campus/reservations/service/ConflictChecker.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/com/campus/reservations/service/InitialStatusResolver.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/campus/reservations/service/InitialStatusResolver.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/com/campus/reservations/service/ReservationContext.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/campus/reservations/service/ReservationContext.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/com/campus/reservations/service/ReservationService.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/campus/reservations/service/ReservationService.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/com/campus/reservations/service/ResourceSearchService.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/campus/reservations/service/ResourceSearchService.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/com/campus/reservations/service/SearchCriteria.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/campus/reservations/service/SearchCriteria.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/com/campus/reservations/service/SequentialIdGenerator.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/campus/reservations/service/SequentialIdGenerator.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/test/java/com/campus/approvals/ApprovalChainTest.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/test/java/com/campus/approvals/ApprovalChainTest.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/test/java/com/campus/approvals/ApprovalWorkflowIntegrationTest.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/test/java/com/campus/approvals/ApprovalWorkflowIntegrationTest.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/test/java/com/campus/approvals/BookingStateLifecycleTest.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/test/java/com/campus/approvals/BookingStateLifecycleTest.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/test/java/com/campus/catalog/CatalogReservationIntegrationTest.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/test/java/com/campus/catalog/CatalogReservationIntegrationTest.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/test/java/com/campus/catalog/CompositeHierarchyTest.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/test/java/com/campus/catalog/CompositeHierarchyTest.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/test/java/com/campus/catalog/ResourceCatalogServiceTest.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/test/java/com/campus/catalog/ResourceCatalogServiceTest.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/test/java/com/campus/catalog/ResourceFactoryMethodTest.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/test/java/com/campus/catalog/ResourceFactoryMethodTest.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/test/java/com/campus/reservations/BookReservationCommandTest.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/test/java/com/campus/reservations/BookReservationCommandTest.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/test/java/com/campus/reservations/CancelReservationCommandTest.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/test/java/com/campus/reservations/CancelReservationCommandTest.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/test/java/com/campus/reservations/ConflictCheckerTest.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/test/java/com/campus/reservations/ConflictCheckerTest.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/test/java/com/campus/reservations/ModifyReservationCommandTest.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/test/java/com/campus/reservations/ModifyReservationCommandTest.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/test/java/com/campus/reservations/ReservationBuilderTest.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/test/java/com/campus/reservations/ReservationBuilderTest.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/test/java/com/campus/reservations/ReservationInvokerTest.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/test/java/com/campus/reservations/ReservationInvokerTest.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/test/java/com/campus/reservations/ReservationServiceIntegrationTest.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/test/java/com/campus/reservations/ReservationServiceIntegrationTest.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/test/java/com/campus/reservations/ResourceSearchServiceTest.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/test/java/com/campus/reservations/ResourceSearchServiceTest.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/test/java/com/campus/reservations/TestEnv.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/test/java/com/campus/reservations/TestEnv.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/test/java/com/campus/reservations/TimeSlotTest.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/test/java/com/campus/reservations/TimeSlotTest.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/com/campus/facade/CampusSystemFacade.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/campus/facade/CampusSystemFacade.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/com/campus/gui/Theme.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/campus/gui/Theme.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/com/campus/gui/WaitlistPanel.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/campus/gui/WaitlistPanel.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/com/campus/waitlist/model/WaitlistEntry.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/campus/waitlist/model/WaitlistEntry.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/com/campus/waitlist/service/NoShowService.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/campus/waitlist/service/NoShowService.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/com/campus/waitlist/service/NotificationService.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/campus/waitlist/service/NotificationService.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/com/campus/waitlist/service/WaitlistService.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/campus/waitlist/service/WaitlistService.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/test/java/com/campus/waitlist/WaitlistServiceTest.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/test/java/com/campus/waitlist/WaitlistServiceTest.java" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -281,9 +40,12 @@
     "ModuleVcsDetector.initialDetectionPerformed": "true",
     "RunOnceActivity.ShowReadmeOnStart": "true",
     "RunOnceActivity.git.unshallow": "true",
-    "git-widget-placeholder": "feature/waitlist-management",
+    "git-widget-placeholder": "update-waitlist--managment",
     "kotlin-language-version-configured": "true",
-    "last_opened_file_path": "C:/Users/Elalameya/Documents/campus-reservation-system"
+    "last_opened_file_path": "C:/Users/Elalameya/Documents/campus-reservation-system",
+    "project.structure.last.edited": "Modules",
+    "project.structure.proportion": "0.0",
+    "project.structure.side.proportion": "0.0"
   }
 }]]></component>
   <component name="SharedIndexes">

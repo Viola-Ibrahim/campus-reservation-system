@@ -47,11 +47,13 @@ import main.java.com.campus.waitlist.repository.InMemoryWaitlistRepository;
 import main.java.com.campus.waitlist.service.CheckInService;
 import main.java.com.campus.waitlist.service.NoShowService;
 import main.java.com.campus.waitlist.service.NotificationService;
+import main.java.com.campus.waitlist.service.WaitlistRules;
 import main.java.com.campus.waitlist.service.WaitlistService;
 
 import java.io.IOException;
 import java.nio.file.Path;
 import java.time.Clock;
+import java.time.Duration;
 import java.time.LocalDate;
 import java.time.LocalDateTime;
 import java.util.ArrayList;
@@ -116,9 +118,9 @@ public class CampusSystemFacade {
         // Member 5 wiring (exact composition root setup: shared ApprovalWorkflowService + Observer)
         this.notificationService = new NotificationService(clock);
         this.waitlistRepository = new InMemoryWaitlistRepository();
-        this.waitlistService = new WaitlistService(waitlistRepository, notificationService, clock);
+        this.waitlistService = new WaitlistService(waitlistRepository, notificationService, clock, buildWaitlistRules());
         this.checkInService = new CheckInService(approvalService);
-        this.noShowService = new NoShowService(approvalService);
+        this.noShowService = new NoShowService(approvalService, clock);
         this.waitlistService.connectTo(approvalService);
         this.notificationService.addObserver(n -> notificationLog.add(0, n));
 
@@ -481,6 +483,60 @@ public class CampusSystemFacade {
             waitlistService.markBooked(entryId);
         }
         return decision;
+    }
+
+    /** The owner leaves the queue or declines an offer; a declined offer goes to the next person. */
+    public boolean leaveWaitlist(String entryId) {
+        User u = getCurrentUser();
+        if (u == null) return false;
+        Optional<WaitlistEntry> found = waitlistRepository.findById(entryId);
+        if (!found.isPresent()) return false;
+        boolean isOwner = u.getId().equals(found.get().getUserId());
+        if (!isOwner && u.getRole() != Role.ADMIN) return false;
+        return waitlistService.cancel(entryId, found.get().getUserId());
+    }
+
+    /** Expires offers nobody booked within {@code holdTime} and passes them to the next in line. */
+    public List<WaitlistEntry> expireStaleWaitlistOffers(Duration holdTime) {
+        return waitlistService.expireStaleOffers(holdTime);
+    }
+
+    /** Auto-release: CONFIRMED bookings not checked in within {@code grace} of their start become NO_SHOW. */
+    public List<TransitionResult> autoReleaseOverdueReservations(Duration grace) {
+        return noShowService.autoReleaseOverdue(getCurrentUser(), grace);
+    }
+
+    /**
+     * Plugs Member 3's availability and Member 1's eligibility rules into the waitlist:
+     * join only when the slot is really taken, offer only when it is really free,
+     * and skip waiting users who may not book the resource.
+     */
+    private WaitlistRules buildWaitlistRules() {
+        return new WaitlistRules() {
+            @Override public Optional<String> checkJoinable(String userId, String resourceId, TimeSlot slot) {
+                if (isSlotFree(resourceId, slot)) {
+                    return Optional.of("No booking holds this slot, so there is nothing to wait for - "
+                            + "book it directly (booking will explain if it is closed or under maintenance)");
+                }
+                return Optional.empty();
+            }
+
+            @Override public boolean isSlotFree(String resourceId, TimeSlot slot) {
+                for (Reservation r : reservationRepository.findActiveByResource(resourceId)) {
+                    if (r.getSlot().overlaps(slot)) return false;
+                }
+                return true;
+            }
+
+            @Override public Optional<String> ineligibleReason(String userId, String resourceId, TimeSlot slot) {
+                User waiting = knownUsers.get(userId);
+                Optional<ResourceView> resource = catalogService.findById(resourceId);
+                if (waiting == null) return Optional.empty();
+                if (!resource.isPresent()) return Optional.of("Resource no longer exists");
+                return Optional.ofNullable(PolicyFactory.forRole(waiting.getRole()).checkEligibility(
+                        waiting, resource.get().requiresTraining(), slot.getRequestedHours()));
+            }
+        };
     }
 
     public List<WaitlistEntry> getAllWaitlistEntries() { return waitlistService.getEntries(); }

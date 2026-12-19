@@ -42,24 +42,32 @@ The Campus Facilities & Equipment Reservation System enables students, teaching 
 
 Member 5 is implemented in `src/main/java/com/campus/waitlist/`.
 
-- `WaitlistService` keeps a FIFO queue for each resource and exact time slot. It implements Member 4's `LifecycleTransitionListener` and notifies the oldest matching user when a lifecycle transition releases a slot.
-- `NotificationService` publishes notifications to registered `WaitlistObserver` listeners (Observer pattern).
-- `CheckInService` and `NoShowService` call Member 4's `ApprovalWorkflowService`, so lifecycle rules remain in one place.
+- `WaitlistService` keeps a FIFO queue for each resource and exact time slot. It implements Member 4's `LifecycleTransitionListener` and, when a lifecycle transition releases a slot, offers it to the oldest eligible user (WAITING -> NOTIFIED -> BOOKED).
+  - One active entry per user/resource/slot; slots in the past are refused.
+  - `cancel(entryId, userId)` lets the owner leave the queue or decline an offer; a declined offer goes straight to the next person.
+  - `expireStaleOffers(holdTime)` expires offers nobody booked (WAITING/NOTIFIED -> EXPIRED) and passes them on.
+  - Only one offer is held per slot, and an offer is only sent while the slot is really free.
+- `WaitlistRules` is the plug-in seam for rules owned by other members. `CampusSystemFacade` supplies: join only when a booking really holds the slot (Member 3), offer only when the slot is free (Member 3), skip users who are not eligible (Member 1 `BookingPolicy`; they keep their place).
+- `NotificationService` publishes notifications to registered `WaitlistObserver` listeners (Observer pattern). A failing observer is logged and skipped; it can no longer break other observers or the booking lifecycle.
+- `CheckInService` and `NoShowService` call Member 4's `ApprovalWorkflowService`, so lifecycle rules remain in one place. `NoShowService.autoReleaseOverdue(actor, grace)` is the auto-release: every CONFIRMED booking not checked in within the grace period after its start becomes NO_SHOW, which frees the slot and notifies the waitlist (actor must be STAFF/ADMIN).
 - A notification does not reserve a slot automatically. The notified user must book through Member 3's `ReservationService`, where Member 1's eligibility rules and Member 2's resource data are still checked.
 - `InMemoryWaitlistRepository` is an in-memory implementation, consistent with the project's current in-memory reservation repository. It is not persistent storage.
 
 ### Register Member 5
 
-Create these objects in the application's composition root after the shared reservation repository, resource provider and approval workflow have been created:
+Create these objects in the application's composition root after the shared reservation repository, resource provider and approval workflow have been created (`CampusSystemFacade` already does this and also passes its `WaitlistRules`):
 
 ```java
 NotificationService notifications = new NotificationService();
 WaitlistService waitlists = new WaitlistService(
-        new InMemoryWaitlistRepository(), notifications);
+        new InMemoryWaitlistRepository(), notifications,
+        Clock.systemDefaultZone(), rules);          // rules: optional, WaitlistRules.NONE by default
 waitlists.connectTo(approvalWorkflowService);
 notifications.addObserver(notification ->
         System.out.println("Notification for " + notification.getUserId()
                 + ": " + notification.getMessage()));
+NoShowService noShows = new NoShowService(approvalWorkflowService);
+noShows.autoReleaseOverdue(staffOrAdmin, Duration.ofMinutes(15));   // run periodically / from the GUI button
 ```
 
 The same `ApprovalWorkflowService` instance must be used for booking lifecycle actions. Do not create a separate lifecycle context for the waitlist.
@@ -68,6 +76,7 @@ The same `ApprovalWorkflowService` instance must be used for booking lifecycle a
 
 `src/test/java/com/campus/reservations/WaitlistIntegrationTest.java` covers FIFO notification after cancellation, matching resource/time-slot behavior, check-in, and no-show release. The tests use the project's shared test fixture and real Member 4 workflow with Member 3's reservation repository and Member 2's resource provider.
 
+`src/test/java/com/campus/waitlist/` adds: `WaitlistQueueRulesTest` (duplicates, leaving, declining, expiry, eligibility, availability, failing observers), `AutoReleaseTest` (grace period, idempotence, permissions) and `FacadeWaitlistFlowTest` (the same rules end-to-end through `CampusSystemFacade` with demo data).
 
 ## Member 5 tests
 

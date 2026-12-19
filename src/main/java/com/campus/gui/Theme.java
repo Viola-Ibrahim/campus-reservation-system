@@ -113,7 +113,8 @@ public final class Theme {
                     } else if (text.contains("PENDING") || text.contains("AWAITING") || text.contains("WAITING")) {
                         c.setBackground(new Color(254, 243, 199));
                         c.setForeground(new Color(161, 98, 7));
-                    } else if (text.contains("REJECTED") || text.contains("NO_SHOW") || text.contains("CANCELLED")) {
+                    } else if (text.contains("REJECTED") || text.contains("NO_SHOW") || text.contains("CANCELLED")
+                            || text.contains("EXPIRED")) {
                         c.setBackground(new Color(254, 226, 226));
                         c.setForeground(new Color(185, 28, 28));
                     } else {
